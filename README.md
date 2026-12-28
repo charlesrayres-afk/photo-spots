@@ -22,6 +22,7 @@ Add a block to `cities`:
 - `from`, `to`: opening hours, 24-hour clock
 - `wk`: on weekdays, only show it after this hour
 - `shut`: closed days, such as `"Sat Sun"`
+- `pins`: exact spots for single ideas, by title: `{"Kid on a swing": [39.87077, -86.13143]}`. Add `, 1` after the numbers if the spot is approximate. Without a pin, Maps opens the place itself
 
 ## Write an idea
 
@@ -39,3 +40,7 @@ Add a block to `cities`:
 - A specific subject to photograph, never a pose
 - Free: no entry fee, paid parking, tour or permit
 - Name, map position and hours checked for each place
+
+## Credits
+
+Some pins come from OpenStreetMap, © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
