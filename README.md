@@ -15,7 +15,7 @@ Add a block to `cities`:
 ]}
 ```
 
-- `name`: full name, then a short name after `/` if the full one is over 13 letters
+- `name`: the real name. If it is over about 18 letters, add a shorter one that locals would still recognize after `/`
 - `find`: search text for Apple Maps, with the state
 - `lat`, `lon`: decimal degrees
 - `day`: `1` if it closes at dusk
